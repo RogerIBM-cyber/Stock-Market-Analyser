@@ -1,0 +1,6 @@
+Project Idea:
+
+create a python app that can read stock market tickers. I want to have a nice application menue which alloows me to enter
+the stock market ticker, the duration of the stock market performance for this ticker and a graph showing the performance.
+This program should be written in a way that I can easliy extend it with further functionality.
+Don't use yfiance instead alpha vantage. The key is RV5YU82RG9BV9MPP
